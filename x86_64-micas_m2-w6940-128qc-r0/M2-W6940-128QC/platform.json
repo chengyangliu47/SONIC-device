@@ -1,0 +1,898 @@
+{
+    "Ethernet0": {
+        "index": "1,1,1,1",
+        "lanes": "17,18,19,20",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/1/1,Eth1/1/2,Eth1/1/3,Eth1/1/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet4": {
+        "index": "2,2,2,2",
+        "lanes": "21,22,23,24",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/2/1,Eth1/2/2,Eth1/2/3,Eth1/2/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet8": {
+        "index": "3,3,3,3",
+        "lanes": "25,26,27,28",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/3/1,Eth1/3/2,Eth1/3/3,Eth1/3/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet12": {
+        "index": "4,4,4,4",
+        "lanes": "29,30,31,32",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/4/1,Eth1/4/2,Eth1/4/3,Eth1/4/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet16": {
+        "index": "5,5,5,5",
+        "lanes": "129,130,131,132",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/5/1,Eth1/5/2,Eth1/5/3,Eth1/5/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet20": {
+        "index": "6,6,6,6",
+        "lanes": "133,134,135,136",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/6/1,Eth1/6/2,Eth1/6/3,Eth1/6/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet24": {
+        "index": "7,7,7,7",
+        "lanes": "41,42,43,44",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/7/1,Eth1/7/2,Eth1/7/3,Eth1/7/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet28": {
+        "index": "8,8,8,8",
+        "lanes": "45,46,47,48",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/8/1,Eth1/8/2,Eth1/8/3,Eth1/8/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet32": {
+        "index": "9,9,9,9",
+        "lanes": "57,58,59,60",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/9/1,Eth1/9/2,Eth1/9/3,Eth1/9/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet36": {
+        "index": "10,10,10,10",
+        "lanes": "61,62,63,64",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/10/1,Eth1/10/2,Eth1/10/3,Eth1/10/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet40": {
+        "index": "11,11,11,11",
+        "lanes": "145,146,147,148",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/11/1,Eth1/11/2,Eth1/11/3,Eth1/11/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet44": {
+        "index": "12,12,12,12",
+        "lanes": "149,150,151,152",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/12/1,Eth1/12/2,Eth1/12/3,Eth1/12/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet48": {
+        "index": "13,13,13,13",
+        "lanes": "137,138,139,140",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/13/1,Eth1/13/2,Eth1/13/3,Eth1/13/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet52": {
+        "index": "14,14,14,14",
+        "lanes": "141,142,143,144",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/14/1,Eth1/14/2,Eth1/14/3,Eth1/14/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet56": {
+        "index": "15,15,15,15",
+        "lanes": "33,34,35,36",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/15/1,Eth1/15/2,Eth1/15/3,Eth1/15/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet60": {
+        "index": "16,16,16,16",
+        "lanes": "37,38,39,40",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/16/1,Eth1/16/2,Eth1/16/3,Eth1/16/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet64": {
+        "index": "17,17,17,17",
+        "lanes": "161,162,163,164",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/17/1,Eth1/17/2,Eth1/17/3,Eth1/17/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet68": {
+        "index": "18,18,18,18",
+        "lanes": "165,166,167,168",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/18/1,Eth1/18/2,Eth1/18/3,Eth1/18/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet72": {
+        "index": "19,19,19,19",
+        "lanes": "153,154,155,156",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/19/1,Eth1/19/2,Eth1/19/3,Eth1/19/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet76": {
+        "index": "20,20,20,20",
+        "lanes": "157,158,159,160",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/20/1,Eth1/20/2,Eth1/20/3,Eth1/20/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet80": {
+        "index": "21,21,21,21",
+        "lanes": "49,50,51,52",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/21/1,Eth1/21/2,Eth1/21/3,Eth1/21/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet84": {
+        "index": "22,22,22,22",
+        "lanes": "53,54,55,56",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/22/1,Eth1/22/2,Eth1/22/3,Eth1/22/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet88": {
+        "index": "23,23,23,23",
+        "lanes": "177,178,179,180",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/23/1,Eth1/23/2,Eth1/23/3,Eth1/23/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet92": {
+        "index": "24,24,24,24",
+        "lanes": "181,182,183,184",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/24/1,Eth1/24/2,Eth1/24/3,Eth1/24/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet96": {
+        "index": "25,25,25,25",
+        "lanes": "169,170,171,172",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/25/1,Eth1/25/2,Eth1/25/3,Eth1/25/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet100": {
+        "index": "26,26,26,26",
+        "lanes": "173,174,175,176",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/26/1,Eth1/26/2,Eth1/26/3,Eth1/26/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet104": {
+        "index": "27,27,27,27",
+        "lanes": "65,66,67,68",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/27/1,Eth1/27/2,Eth1/27/3,Eth1/27/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet108": {
+        "index": "28,28,28,28",
+        "lanes": "69,70,71,72",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/28/1,Eth1/28/2,Eth1/28/3,Eth1/28/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet112": {
+        "index": "29,29,29,29",
+        "lanes": "209,210,211,212",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/29/1,Eth1/29/2,Eth1/29/3,Eth1/29/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet116": {
+        "index": "30,30,30,30",
+        "lanes": "213,214,215,216",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/30/1,Eth1/30/2,Eth1/30/3,Eth1/30/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet120": {
+        "index": "31,31,31,31",
+        "lanes": "185,186,187,188",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/31/1,Eth1/31/2,Eth1/31/3,Eth1/31/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet124": {
+        "index": "32,32,32,32",
+        "lanes": "189,190,191,192",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/32/1,Eth1/32/2,Eth1/32/3,Eth1/32/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet128": {
+        "index": "33,33,33,33",
+        "lanes": "81,82,83,84",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/33/1,Eth1/33/2,Eth1/33/3,Eth1/33/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet132": {
+        "index": "34,34,34,34",
+        "lanes": "85,86,87,88",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/34/1,Eth1/34/2,Eth1/34/3,Eth1/34/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet136": {
+        "index": "35,35,35,35",
+        "lanes": "193,194,195,196",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/35/1,Eth1/35/2,Eth1/35/3,Eth1/35/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet140": {
+        "index": "36,36,36,36",
+        "lanes": "197,198,199,200",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/36/1,Eth1/36/2,Eth1/36/3,Eth1/36/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet144": {
+        "index": "37,37,37,37",
+        "lanes": "201,202,203,204",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/37/1,Eth1/37/2,Eth1/37/3,Eth1/37/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet148": {
+        "index": "38,38,38,38",
+        "lanes": "205,206,207,208",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/38/1,Eth1/38/2,Eth1/38/3,Eth1/38/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet152": {
+        "index": "39,39,39,39",
+        "lanes": "97,98,99,100",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/39/1,Eth1/39/2,Eth1/39/3,Eth1/39/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet156": {
+        "index": "40,40,40,40",
+        "lanes": "101,102,103,104",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/40/1,Eth1/40/2,Eth1/40/3,Eth1/40/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet160": {
+        "index": "41,41,41,41",
+        "lanes": "121,122,123,124",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/41/1,Eth1/41/2,Eth1/41/3,Eth1/41/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet164": {
+        "index": "42,42,42,42",
+        "lanes": "125,126,127,128",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/42/1,Eth1/42/2,Eth1/42/3,Eth1/42/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet168": {
+        "index": "43,43,43,43",
+        "lanes": "217,218,219,220",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/43/1,Eth1/43/2,Eth1/43/3,Eth1/43/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet172": {
+        "index": "44,44,44,44",
+        "lanes": "221,222,223,224",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/44/1,Eth1/44/2,Eth1/44/3,Eth1/44/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet176": {
+        "index": "45,45,45,45",
+        "lanes": "113,114,115,116",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/45/1,Eth1/45/2,Eth1/45/3,Eth1/45/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet180": {
+        "index": "46,46,46,46",
+        "lanes": "117,118,119,120",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/46/1,Eth1/46/2,Eth1/46/3,Eth1/46/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet184": {
+        "index": "47,47,47,47",
+        "lanes": "105,106,107,108",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/47/1,Eth1/47/2,Eth1/47/3,Eth1/47/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet188": {
+        "index": "48,48,48,48",
+        "lanes": "109,110,111,112",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/48/1,Eth1/48/2,Eth1/48/3,Eth1/48/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet192": {
+        "index": "49,49,49,49",
+        "lanes": "225,226,227,228",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/49/1,Eth1/49/2,Eth1/49/3,Eth1/49/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet196": {
+        "index": "50,50,50,50",
+        "lanes": "229,230,231,232",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/50/1,Eth1/50/2,Eth1/50/3,Eth1/50/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet200": {
+        "index": "51,51,51,51",
+        "lanes": "233,234,235,236",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/51/1,Eth1/51/2,Eth1/51/3,Eth1/51/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet204": {
+        "index": "52,52,52,52",
+        "lanes": "237,238,239,240",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/52/1,Eth1/52/2,Eth1/52/3,Eth1/52/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet208": {
+        "index": "53,53,53,53",
+        "lanes": "89,90,91,92",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/53/1,Eth1/53/2,Eth1/53/3,Eth1/53/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet212": {
+        "index": "54,54,54,54",
+        "lanes": "93,94,95,96",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/54/1,Eth1/54/2,Eth1/54/3,Eth1/54/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet216": {
+        "index": "55,55,55,55",
+        "lanes": "241,242,243,244",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/55/1,Eth1/55/2,Eth1/55/3,Eth1/55/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet220": {
+        "index": "56,56,56,56",
+        "lanes": "245,246,247,248",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/56/1,Eth1/56/2,Eth1/56/3,Eth1/56/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet224": {
+        "index": "57,57,57,57",
+        "lanes": "249,250,251,252",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/57/1,Eth1/57/2,Eth1/57/3,Eth1/57/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet228": {
+        "index": "58,58,58,58",
+        "lanes": "253,254,255,256",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/58/1,Eth1/58/2,Eth1/58/3,Eth1/58/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet232": {
+        "index": "59,59,59,59",
+        "lanes": "73,74,75,76",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/59/1,Eth1/59/2,Eth1/59/3,Eth1/59/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet236": {
+        "index": "60,60,60,60",
+        "lanes": "77,78,79,80",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/60/1,Eth1/60/2,Eth1/60/3,Eth1/60/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet240": {
+        "index": "61,61,61,61",
+        "lanes": "257,258,259,260",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/61/1,Eth1/61/2,Eth1/61/3,Eth1/61/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet244": {
+        "index": "62,62,62,62",
+        "lanes": "261,262,263,264",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/62/1,Eth1/62/2,Eth1/62/3,Eth1/62/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet248": {
+        "index": "63,63,63,63",
+        "lanes": "265,266,267,268",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/63/1,Eth1/63/2,Eth1/63/3,Eth1/63/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet252": {
+        "index": "64,64,64,64",
+        "lanes": "269,270,271,272",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/64/1,Eth1/64/2,Eth1/64/3,Eth1/64/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet256": {
+        "index": "65,65,65,65",
+        "lanes": "433,434,435,436",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/65/1,Eth1/65/2,Eth1/65/3,Eth1/65/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet260": {
+        "index": "66,66,66,66",
+        "lanes": "437,438,439,440",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/66/1,Eth1/66/2,Eth1/66/3,Eth1/66/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet264": {
+        "index": "67,67,67,67",
+        "lanes": "273,274,275,276",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/67/1,Eth1/67/2,Eth1/67/3,Eth1/67/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet268": {
+        "index": "68,68,68,68",
+        "lanes": "277,278,279,280",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/68/1,Eth1/68/2,Eth1/68/3,Eth1/68/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet272": {
+        "index": "69,69,69,69",
+        "lanes": "281,282,283,284",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/69/1,Eth1/69/2,Eth1/69/3,Eth1/69/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet276": {
+        "index": "70,70,70,70",
+        "lanes": "285,286,287,288",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/70/1,Eth1/70/2,Eth1/70/3,Eth1/70/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet280": {
+        "index": "71,71,71,71",
+        "lanes": "417,418,419,420",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/71/1,Eth1/71/2,Eth1/71/3,Eth1/71/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet284": {
+        "index": "72,72,72,72",
+        "lanes": "421,422,423,424",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/72/1,Eth1/72/2,Eth1/72/3,Eth1/72/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet288": {
+        "index": "73,73,73,73",
+        "lanes": "393,394,395,396",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/73/1,Eth1/73/2,Eth1/73/3,Eth1/73/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet292": {
+        "index": "74,74,74,74",
+        "lanes": "397,398,399,400",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/74/1,Eth1/74/2,Eth1/74/3,Eth1/74/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet296": {
+        "index": "75,75,75,75",
+        "lanes": "289,290,291,292",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/75/1,Eth1/75/2,Eth1/75/3,Eth1/75/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet300": {
+        "index": "76,76,76,76",
+        "lanes": "293,294,295,296",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/76/1,Eth1/76/2,Eth1/76/3,Eth1/76/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet304": {
+        "index": "77,77,77,77",
+        "lanes": "401,402,403,404",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/77/1,Eth1/77/2,Eth1/77/3,Eth1/77/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet308": {
+        "index": "78,78,78,78",
+        "lanes": "405,406,407,408",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/78/1,Eth1/78/2,Eth1/78/3,Eth1/78/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet312": {
+        "index": "79,79,79,79",
+        "lanes": "409,410,411,412",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/79/1,Eth1/79/2,Eth1/79/3,Eth1/79/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet316": {
+        "index": "80,80,80,80",
+        "lanes": "413,414,415,416",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/80/1,Eth1/80/2,Eth1/80/3,Eth1/80/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet320": {
+        "index": "81,81,81,81",
+        "lanes": "305,306,307,308",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/81/1,Eth1/81/2,Eth1/81/3,Eth1/81/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet324": {
+        "index": "82,82,82,82",
+        "lanes": "309,310,311,312",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/82/1,Eth1/82/2,Eth1/82/3,Eth1/82/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet328": {
+        "index": "83,83,83,83",
+        "lanes": "385,386,387,388",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/83/1,Eth1/83/2,Eth1/83/3,Eth1/83/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet332": {
+        "index": "84,84,84,84",
+        "lanes": "389,390,391,392",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/84/1,Eth1/84/2,Eth1/84/3,Eth1/84/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet336": {
+        "index": "85,85,85,85",
+        "lanes": "425,426,427,428",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/85/1,Eth1/85/2,Eth1/85/3,Eth1/85/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet340": {
+        "index": "86,86,86,86",
+        "lanes": "429,430,431,432",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/86/1,Eth1/86/2,Eth1/86/3,Eth1/86/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet344": {
+        "index": "87,87,87,87",
+        "lanes": "321,322,323,324",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/87/1,Eth1/87/2,Eth1/87/3,Eth1/87/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet348": {
+        "index": "88,88,88,88",
+        "lanes": "325,326,327,328",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/88/1,Eth1/88/2,Eth1/88/3,Eth1/88/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet352": {
+        "index": "89,89,89,89",
+        "lanes": "313,314,315,316",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/89/1,Eth1/89/2,Eth1/89/3,Eth1/89/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet356": {
+        "index": "90,90,90,90",
+        "lanes": "317,318,319,320",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/90/1,Eth1/90/2,Eth1/90/3,Eth1/90/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet360": {
+        "index": "91,91,91,91",
+        "lanes": "441,442,443,444",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/91/1,Eth1/91/2,Eth1/91/3,Eth1/91/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet364": {
+        "index": "92,92,92,92",
+        "lanes": "445,446,447,448",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/92/1,Eth1/92/2,Eth1/92/3,Eth1/92/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet368": {
+        "index": "93,93,93,93",
+        "lanes": "337,338,339,340",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/93/1,Eth1/93/2,Eth1/93/3,Eth1/93/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet372": {
+        "index": "94,94,94,94",
+        "lanes": "341,342,343,344",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/94/1,Eth1/94/2,Eth1/94/3,Eth1/94/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet376": {
+        "index": "95,95,95,95",
+        "lanes": "297,298,299,300",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/95/1,Eth1/95/2,Eth1/95/3,Eth1/95/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet380": {
+        "index": "96,96,96,96",
+        "lanes": "301,302,303,304",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/96/1,Eth1/96/2,Eth1/96/3,Eth1/96/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet384": {
+        "index": "97,97,97,97",
+        "lanes": "457,458,459,460",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/97/1,Eth1/97/2,Eth1/97/3,Eth1/97/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet388": {
+        "index": "98,98,98,98",
+        "lanes": "461,462,463,464",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/98/1,Eth1/98/2,Eth1/98/3,Eth1/98/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet392": {
+        "index": "99,99,99,99",
+        "lanes": "353,354,355,356",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/99/1,Eth1/99/2,Eth1/99/3,Eth1/99/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet396": {
+        "index": "100,100,100,100",
+        "lanes": "357,358,359,360",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/100/1,Eth1/100/2,Eth1/100/3,Eth1/100/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet400": {
+        "index": "101,101,101,101",
+        "lanes": "329,330,331,332",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/101/1,Eth1/101/2,Eth1/101/3,Eth1/101/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet404": {
+        "index": "102,102,102,102",
+        "lanes": "333,334,335,336",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/102/1,Eth1/102/2,Eth1/102/3,Eth1/102/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet408": {
+        "index": "103,103,103,103",
+        "lanes": "473,474,475,476",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/103/1,Eth1/103/2,Eth1/103/3,Eth1/103/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet412": {
+        "index": "104,104,104,104",
+        "lanes": "477,478,479,480",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/104/1,Eth1/104/2,Eth1/104/3,Eth1/104/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet416": {
+        "index": "105,105,105,105",
+        "lanes": "369,370,371,372",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/105/1,Eth1/105/2,Eth1/105/3,Eth1/105/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet420": {
+        "index": "106,106,106,106",
+        "lanes": "373,374,375,376",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/106/1,Eth1/106/2,Eth1/106/3,Eth1/106/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet424": {
+        "index": "107,107,107,107",
+        "lanes": "345,346,347,348",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/107/1,Eth1/107/2,Eth1/107/3,Eth1/107/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet428": {
+        "index": "108,108,108,108",
+        "lanes": "349,350,351,352",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/108/1,Eth1/108/2,Eth1/108/3,Eth1/108/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet432": {
+        "index": "109,109,109,109",
+        "lanes": "449,450,451,452",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/109/1,Eth1/109/2,Eth1/109/3,Eth1/109/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet436": {
+        "index": "110,110,110,110",
+        "lanes": "453,454,455,456",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/110/1,Eth1/110/2,Eth1/110/3,Eth1/110/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet440": {
+        "index": "111,111,111,111",
+        "lanes": "465,466,467,468",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/111/1,Eth1/111/2,Eth1/111/3,Eth1/111/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet444": {
+        "index": "112,112,112,112",
+        "lanes": "469,470,471,472",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/112/1,Eth1/112/2,Eth1/112/3,Eth1/112/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet448": {
+        "index": "113,113,113,113",
+        "lanes": "361,362,363,364",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/113/1,Eth1/113/2,Eth1/113/3,Eth1/113/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet452": {
+        "index": "114,114,114,114",
+        "lanes": "365,366,367,368",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/114/1,Eth1/114/2,Eth1/114/3,Eth1/114/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet456": {
+        "index": "115,115,115,115",
+        "lanes": "489,490,491,492",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/115/1,Eth1/115/2,Eth1/115/3,Eth1/115/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet460": {
+        "index": "116,116,116,116",
+        "lanes": "493,494,495,496",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/116/1,Eth1/116/2,Eth1/116/3,Eth1/116/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet464": {
+        "index": "117,117,117,117",
+        "lanes": "481,482,483,484",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/117/1,Eth1/117/2,Eth1/117/3,Eth1/117/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet468": {
+        "index": "118,118,118,118",
+        "lanes": "485,486,487,488",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/118/1,Eth1/118/2,Eth1/118/3,Eth1/118/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet472": {
+        "index": "119,119,119,119",
+        "lanes": "377,378,379,380",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/119/1,Eth1/119/2,Eth1/119/3,Eth1/119/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet476": {
+        "index": "120,120,120,120",
+        "lanes": "381,382,383,384",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/120/1,Eth1/120/2,Eth1/120/3,Eth1/120/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet480": {
+        "index": "121,121,121,121",
+        "lanes": "505,506,507,508",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/121/1,Eth1/121/2,Eth1/121/3,Eth1/121/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet484": {
+        "index": "122,122,122,122",
+        "lanes": "509,510,511,512",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/122/1,Eth1/122/2,Eth1/122/3,Eth1/122/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet488": {
+        "index": "123,123,123,123",
+        "lanes": "497,498,499,500",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/123/1,Eth1/123/2,Eth1/123/3,Eth1/123/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet492": {
+        "index": "124,124,124,124",
+        "lanes": "501,502,503,504",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/124/1,Eth1/124/2,Eth1/124/3,Eth1/124/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet496": {
+        "index": "125,125,125,125",
+        "lanes": "9,10,11,12",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/125/1,Eth1/125/2,Eth1/125/3,Eth1/125/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet500": {
+        "index": "126,126,126,126",
+        "lanes": "13,14,15,16",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/126/1,Eth1/126/2,Eth1/126/3,Eth1/126/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet504": {
+        "index": "127,127,127,127",
+        "lanes": "1,2,3,4",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/127/1,Eth1/127/2,Eth1/127/3,Eth1/127/4",
+        "default_brkout_mode": "1x400G(4)"
+    },
+    "Ethernet508": {
+        "index": "128,128,128,128",
+        "lanes": "5,6,7,8",
+        "breakout_modes": "1x400G(4),1x200G(4),1x50G,2x200G(4),2x100G(4),4x100G(4)",
+        "alias_at_lanes": "Eth1/128/1,Eth1/128/2,Eth1/128/3,Eth1/128/4",
+        "default_brkout_mode": "1x400G(4)"
+    }
+}

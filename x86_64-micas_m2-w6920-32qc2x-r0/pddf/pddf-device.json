@@ -1,0 +1,6231 @@
+{
+  "PLATFORM": {
+    "num_psus": 2,
+    "num_fantrays": 6,
+    "num_fans_pertray": 2,
+    "num_ports": 34,
+    "num_temps": 8,
+    "num_components": 7,
+    "pddf_dev_types": {
+      "description": "M2-W6920-32QC2X",
+      "CPLD": [
+        "i2c_cpld"
+      ],
+      "PSU": [
+        "psu_eeprom",
+        "psu_pmbus"
+      ],
+      "FAN": [
+        "fan_ctrl",
+        "fan_cpld",
+        "fan_eeprom"
+      ],
+      "PORT_MODULE": [
+        "pddf_xcvr"
+      ]
+    },
+    "std_kos": [
+      "coretemp",
+      "i2c_ismt",
+      "i2c_i801",
+      "i2c_dev",
+      "i2c_algo_bit",
+      "i2c_gpio",
+      "i2c_mux",
+      "optoe",
+      "at24"
+    ],
+    "pddf_kos": [
+      "pddf_client_module",
+      "pddf_fpgai2c_module",
+      "pddf_fpgai2c_driver",
+      "pddf_cpld_module",
+      "pddf_cpld_driver",
+      "pddf_xcvr_module",
+      "pddf_xcvr_driver_module",
+      "pddf_psu_driver_module",
+      "pddf_psu_module",
+      "pddf_fan_driver_module",
+      "pddf_fan_module",
+      "pddf_led_module"
+    ],
+    "custom_kos": [
+      "wb_i2c_gpio_device gpio_sda=31 gpio_scl=32 gpio_chip_name=INTC3000:00",
+      "platform_common dfd_my_type=0x40c1",
+      "wb_fpga_pcie",
+      "wb_pcie_dev",
+      "wb_pcie_dev_device",
+      "wb_lpc_drv",
+      "wb_lpc_drv_device",
+      "wb_io_dev",
+      "wb_io_dev_device",
+      "wb_platform_i2c_dev",
+      "wb_spi_dev",
+      "wb_fpga_i2c_bus_drv",
+      "wb_fpga_i2c_bus_device",
+      "wb_fpga_pca954x_drv",
+      "wb_fpga_pca954x_device",
+      "wb_platform_i2c_dev_device",
+      "wb_lm75",
+      "wb_tmp401",
+      "wb_pmbus_core",
+      "wb_xdpe132g5c_pmbus",
+      "wb_wdt",
+      "wb_wdt_device",
+      "plat_dfd",
+      "plat_switch",
+      "plat_fan",
+      "plat_psu",
+      "plat_sff",
+      "plat_sensor"
+    ]
+  },
+
+  "SYSTEM": {
+    "dev_info": {
+      "device_type": "CPU",
+      "device_name": "ROOT_COMPLEX",
+      "device_parent": null
+    },
+    "i2c": {
+      "CONTROLLERS": [
+        {
+          "dev_name": "i2c-2",
+          "dev": "I2C-GPIO0"
+        },
+        {
+          "dev_name": "i2c-26",
+          "dev": "FPGA-I2C26"
+        },
+        {
+          "dev_name": "i2c-28",
+          "dev": "FPGA-I2C28"
+        },
+        {
+          "dev_name": "i2c-30",
+          "dev": "FPGA-I2C30"
+        },
+        {
+          "dev_name": "i2c-47",
+          "dev": "FPGA-I2C47"
+        },
+        {
+          "dev_name": "i2c-48",
+          "dev": "FPGA-I2C48"
+        },
+        {
+          "dev_name": "i2c-49",
+          "dev": "FPGA-I2C49"
+        },
+        {
+          "dev_name": "i2c-50",
+          "dev": "FPGA-I2C50"
+        },
+        {
+          "dev_name": "i2c-51",
+          "dev": "FPGA-I2C51"
+        },
+        {
+          "dev_name": "i2c-52",
+          "dev": "FPGA-I2C52"
+        },
+        {
+          "dev_name": "i2c-53",
+          "dev": "FPGA-I2C53"
+        },
+        {
+          "dev_name": "i2c-54",
+          "dev": "FPGA-I2C54"
+        },
+        {
+          "dev_name": "i2c-55",
+          "dev": "FPGA-I2C55"
+        },
+        {
+          "dev_name": "i2c-56",
+          "dev": "FPGA-I2C56"
+        },
+        {
+          "dev_name": "i2c-57",
+          "dev": "FPGA-I2C57"
+        },
+        {
+          "dev_name": "i2c-58",
+          "dev": "FPGA-I2C58"
+        },
+        {
+          "dev_name": "i2c-59",
+          "dev": "FPGA-I2C59"
+        },
+        {
+          "dev_name": "i2c-63",
+          "dev": "FPGA-I2C63"
+        },
+        {
+          "dev_name": "i2c-64",
+          "dev": "FPGA-I2C64"
+        },
+        {
+          "dev_name": "i2c-65",
+          "dev": "FPGA-I2C65"
+        },
+        {
+          "dev_name": "i2c-66",
+          "dev": "FPGA-I2C66"
+        },
+        {
+          "dev_name": "i2c-67",
+          "dev": "FPGA-I2C67"
+        },
+        {
+          "dev_name": "i2c-68",
+          "dev": "FPGA-I2C68"
+        },
+        {
+          "dev_name": "i2c-69",
+          "dev": "FPGA-I2C69"
+        },
+        {
+          "dev_name": "i2c-70",
+          "dev": "FPGA-I2C70"
+        },
+        {
+          "dev_name": "i2c-71",
+          "dev": "FPGA-I2C71"
+        },
+        {
+          "dev_name": "i2c-72",
+          "dev": "FPGA-I2C72"
+        },
+        {
+          "dev_name": "i2c-73",
+          "dev": "FPGA-I2C73"
+        },
+        {
+          "dev_name": "i2c-74",
+          "dev": "FPGA-I2C74"
+        },
+        {
+          "dev_name": "i2c-75",
+          "dev": "FPGA-I2C75"
+        },
+        {
+          "dev_name": "i2c-76",
+          "dev": "FPGA-I2C76"
+        },
+        {
+          "dev_name": "i2c-77",
+          "dev": "FPGA-I2C77"
+        },
+        {
+          "dev_name": "i2c-78",
+          "dev": "FPGA-I2C78"
+        },
+        {
+          "dev_name": "i2c-79",
+          "dev": "FPGA-I2C79"
+        },
+        {
+          "dev_name": "i2c-80",
+          "dev": "FPGA-I2C80"
+        },
+        {
+          "dev_name": "i2c-81",
+          "dev": "FPGA-I2C81"
+        },
+        {
+          "dev_name": "i2c-82",
+          "dev": "FPGA-I2C82"
+        },
+        {
+          "dev_name": "i2c-83",
+          "dev": "FPGA-I2C83"
+        },
+        {
+          "dev_name": "i2c-84",
+          "dev": "FPGA-I2C84"
+        },
+        {
+          "dev_name": "i2c-85",
+          "dev": "FPGA-I2C85"
+        },
+        {
+          "dev_name": "i2c-86",
+          "dev": "FPGA-I2C86"
+        },
+        {
+          "dev_name": "i2c-87",
+          "dev": "FPGA-I2C87"
+        },
+        {
+          "dev_name": "i2c-88",
+          "dev": "FPGA-I2C88"
+        },
+        {
+          "dev_name": "i2c-89",
+          "dev": "FPGA-I2C89"
+        },
+        {
+          "dev_name": "i2c-90",
+          "dev": "FPGA-I2C90"
+        },
+        {
+          "dev_name": "i2c-91",
+          "dev": "FPGA-I2C91"
+        },
+        {
+          "dev_name": "i2c-92",
+          "dev": "FPGA-I2C92"
+        },
+        {
+          "dev_name": "i2c-93",
+          "dev": "FPGA-I2C93"
+        },
+        {
+          "dev_name": "i2c-94",
+          "dev": "FPGA-I2C94"
+        },
+        {
+          "dev_name": "i2c-95",
+          "dev": "FPGA-I2C95"
+        },
+        {
+          "dev_name": "i2c-96",
+          "dev": "FPGA-I2C96"
+        }
+      ]
+    }
+  },
+
+  "I2C-GPIO0": {
+    "dev_info": {
+      "device_type": "I2C-GPIO",
+      "device_name": "I2C-GPIO0",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x2"
+      },
+      "DEVICES": [
+        {
+          "dev": "EEPROM1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C26": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C26",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x1A"
+      },
+      "DEVICES": [
+        {
+          "dev": "MAC_CPLDA"
+        },
+        {
+          "dev": "MAC_CPLDB"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C28": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C28",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x1C"
+      },
+      "DEVICES": [
+        {
+          "dev": "FAN-CTRL"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C30": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C30",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x1E"
+      },
+      "DEVICES": [
+        {
+          "dev": "TEMP9"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C47": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C47",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x2F"
+      },
+      "DEVICES": [
+        {
+          "dev": "FAN6-EEPROM"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C48": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C48",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x30"
+      },
+      "DEVICES": [
+        {
+          "dev": "FAN5-EEPROM"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C49": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C49",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x31"
+      },
+      "DEVICES": [
+        {
+          "dev": "FAN4-EEPROM"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C50": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C50",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x32"
+      },
+      "DEVICES": [
+        {
+          "dev": "FAN3-EEPROM"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C51": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C51",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x33"
+      },
+      "DEVICES": [
+        {
+          "dev": "FAN2-EEPROM"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C52": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C52",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x34"
+      },
+      "DEVICES": [
+        {
+          "dev": "FAN1-EEPROM"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C53": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C53",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x35"
+      },
+      "DEVICES": [
+        {
+          "dev": "TEMP1"
+        },
+        {
+          "dev": "TEMP2"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C54": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C54",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x36"
+      },
+      "DEVICES": [
+        {
+          "dev": "FCB-EEPROM"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C55": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C55",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x37"
+      },
+      "DEVICES": [
+        {
+          "dev": "MAC-EEPROM"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C56": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C56",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x38"
+      },
+      "DEVICES": [
+        {
+          "dev": "TEMP3"
+        },
+        {
+          "dev": "TEMP6"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C57": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C57",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x39"
+      },
+      "DEVICES": [
+        {
+          "dev": "TEMP4"
+        },
+        {
+          "dev": "TEMP5"
+        },
+        {
+          "dev": "TEMP7"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C58": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C58",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x3A"
+      },
+      "DEVICES": [
+        {
+          "dev": "PSU2"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C59": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C59",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x3B"
+      },
+      "DEVICES": [
+        {
+          "dev": "PSU1"
+        }
+      ]
+    }
+  },
+
+  "EEPROM1": {
+    "dev_info": {
+      "device_type": "EEPROM",
+      "device_name": "EEPROM1",
+      "device_parent": "I2C-GPIO0"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x2",
+        "dev_addr": "0x56",
+        "dev_type": "24c02"
+      },
+      "dev_attr": {
+        "access_mode": "BLOCK"
+      },
+      "attr_list": [{
+        "attr_name": "eeprom"
+      }]
+    }
+  },
+  "MAC_CPLDA": {
+    "dev_info": {
+      "device_type": "CPLD",
+      "device_name": "MAC_CPLDA",
+      "device_parent": "FPGA-I2C26"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x1a",
+        "dev_addr": "0x1d",
+        "dev_type": "i2c_cpld"
+      },
+      "dev_attr": {}
+    }
+  },
+  "MAC_CPLDB": {
+    "dev_info": {
+      "device_type": "CPLD",
+      "device_name": "MAC_CPLDB",
+      "device_parent": "FPGA-I2C26"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x1a",
+        "dev_addr": "0x2d",
+        "dev_type": "i2c_cpld"
+      },
+      "dev_attr": {}
+    }
+  },
+  "FAN_CPLD": {
+    "dev_info": {
+      "device_type": "CPLD",
+      "device_name": "FAN_CPLD",
+      "device_parent": "FPGA-I2C28"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x1c",
+        "dev_addr": "0x3d",
+        "dev_type": "i2c_cpld"
+      },
+      "dev_attr": {}
+    }
+  },
+  "TEMP9": {
+    "dev_info": {
+      "device_type": "TEMP_SENSOR",
+      "device_name": "TEMP9"
+    },
+    "dev_attr": {
+      "display_name": "MAC_CORE_VR"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x1e",
+        "dev_addr": "0x40",
+        "dev_type": "wb_xdpe132g5c_pmbus"
+      }
+    }
+  },
+
+  "FAN6-EEPROM": {
+    "dev_info": {
+      "device_type": "EEPROM",
+      "device_name": "FAN6-EEPROM",
+      "device_parent": "FPGA-I2C47"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x2f",
+        "dev_addr": "0x50",
+        "dev_type": "24c64"
+      },
+      "dev_attr": {
+        "access_mode": "BLOCK"
+      },
+      "attr_list": [{
+        "attr_name": "eeprom"
+      }]
+    }
+  },
+  "FAN5-EEPROM": {
+    "dev_info": {
+      "device_type": "EEPROM",
+      "device_name": "FAN5-EEPROM",
+      "device_parent": "FPGA-I2C48"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x30",
+        "dev_addr": "0x50",
+        "dev_type": "24c64"
+      },
+      "dev_attr": {
+        "access_mode": "BLOCK"
+      },
+      "attr_list": [{
+        "attr_name": "eeprom"
+      }]
+    }
+  },
+  "FAN4-EEPROM": {
+    "dev_info": {
+      "device_type": "EEPROM",
+      "device_name": "FAN4-EEPROM",
+      "device_parent": "FPGA-I2C49"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x31",
+        "dev_addr": "0x50",
+        "dev_type": "24c64"
+      },
+      "dev_attr": {
+        "access_mode": "BLOCK"
+      },
+      "attr_list": [{
+        "attr_name": "eeprom"
+      }]
+    }
+  },
+  "FAN3-EEPROM": {
+    "dev_info": {
+      "device_type": "EEPROM",
+      "device_name": "FAN3-EEPROM",
+      "device_parent": "FPGA-I2C50"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x32",
+        "dev_addr": "0x50",
+        "dev_type": "24c64"
+      },
+      "dev_attr": {
+        "access_mode": "BLOCK"
+      },
+      "attr_list": [{
+        "attr_name": "eeprom"
+      }]
+    }
+  },
+  "FAN2-EEPROM": {
+    "dev_info": {
+      "device_type": "EEPROM",
+      "device_name": "FAN2-EEPROM",
+      "device_parent": "FPGA-I2C51"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x33",
+        "dev_addr": "0x50",
+        "dev_type": "24c64"
+      },
+      "dev_attr": {
+        "access_mode": "BLOCK"
+      },
+      "attr_list": [{
+        "attr_name": "eeprom"
+      }]
+    }
+  },
+  "FAN1-EEPROM": {
+    "dev_info": {
+      "device_type": "EEPROM",
+      "device_name": "FAN1-EEPROM",
+      "device_parent": "FPGA-I2C52"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x34",
+        "dev_addr": "0x50",
+        "dev_type": "24c64"
+      },
+      "dev_attr": {
+        "access_mode": "BLOCK"
+      },
+      "attr_list": [{
+        "attr_name": "eeprom"
+      }]
+    }
+  },
+  "TEMP1": {
+    "dev_info": {
+      "device_type": "TEMP_SENSOR",
+      "device_name": "TEMP1",
+      "device_parent": "FPGA-I2C53"
+    },
+    "dev_attr": {
+      "display_name": "FAN_LM75_TEMP1(53-0x48)"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x35",
+        "dev_addr": "0x48",
+        "dev_type": "wb_lm75"
+      },
+      "attr_list": [
+        {"attr_name": "temp1_high_threshold", "drv_attr_name":"temp1_max"},
+        {"attr_name": "temp1_input"}
+      ]
+    }
+  },
+  "TEMP2": {
+    "dev_info": {
+      "device_type": "TEMP_SENSOR",
+      "device_name": "TEMP2",
+      "device_parent": "FPGA-I2C53"
+    },
+    "dev_attr": {
+      "display_name": "FAN_LM75_TEMP2(53-0x49)"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x35",
+        "dev_addr": "0x49",
+        "dev_type": "wb_lm75"
+      },
+      "attr_list": [
+        {"attr_name": "temp1_high_threshold", "drv_attr_name":"temp1_max"},
+        {"attr_name": "temp1_input"}
+      ]
+    }
+  },
+  "FCB-EEPROM": {
+    "dev_info": {
+      "device_type": "EEPROM",
+      "device_name": "FCB-EEPROM",
+      "device_parent": "FPGA-I2C54"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x36",
+        "dev_addr": "0x56",
+        "dev_type": "24c02"
+      },
+      "dev_attr": {
+        "access_mode": "BLOCK"
+      },
+      "attr_list": [{
+        "attr_name": "eeprom"
+      }]
+    }
+  },
+  "MAC-EEPROM": {
+    "dev_info": {
+      "device_type": "EEPROM",
+      "device_name": "MAC-EEPROM",
+      "device_parent": "FPGA-I2C55"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x37",
+        "dev_addr": "0x57",
+        "dev_type": "24c02"
+      },
+      "dev_attr": {
+        "access_mode": "BLOCK"
+      },
+      "attr_list": [{
+        "attr_name": "eeprom"
+      }]
+    }
+  },
+  "TEMP6": {
+    "dev_info": {
+      "device_type": "TEMP_SENSOR",
+      "device_name": "TEMP6",
+      "device_parent": "FPGA-I2C56"
+    },
+    "dev_attr": {
+      "display_name": "MAC_TMP411_TEMP1(56-0x4C)"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x38",
+        "dev_addr": "0x4c",
+        "dev_type": "wb_tmp411"
+      },
+      "attr_list": [
+        {"attr_name": "temp1_high_crit_threshold", "drv_attr_name":"temp2_crit"},
+        {"attr_name": "temp1_high_threshold", "drv_attr_name":"temp2_max"},
+        {"attr_name": "temp1_input", "drv_attr_name":"temp2_input"}
+      ]
+    }
+  },
+  "TEMP3": {
+    "dev_info": {
+      "device_type": "TEMP_SENSOR",
+      "device_name": "TEMP3",
+      "device_parent": "FPGA-I2C56"
+    },
+    "dev_attr": {
+      "display_name": "MAC_LM75_TEMP1(56-0x4B)"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x38",
+        "dev_addr": "0x4b",
+        "dev_type": "wb_lm75"
+      },
+      "attr_list": [
+        {"attr_name": "temp1_high_threshold", "drv_attr_name":"temp1_max"},
+        {"attr_name": "temp1_input"}
+      ]
+    }
+  },
+  "TEMP7": {
+    "dev_info": {
+      "device_type": "TEMP_SENSOR",
+      "device_name": "TEMP7",
+      "device_parent": "FPGA-I2C57"
+    },
+    "dev_attr": {
+      "display_name": "MAC_TMP411_TEMP2(57-0x4C)"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x39",
+        "dev_addr": "0x4c",
+        "dev_type": "wb_tmp411"
+      },
+      "attr_list": [
+        {"attr_name": "temp1_high_crit_threshold", "drv_attr_name":"temp2_crit"},
+        {"attr_name": "temp1_high_threshold", "drv_attr_name":"temp2_max"},
+        {"attr_name": "temp1_input", "drv_attr_name":"temp2_input"}
+      ]
+    }
+  },
+  "TEMP4": {
+    "dev_info": {
+      "device_type": "TEMP_SENSOR",
+      "device_name": "TEMP4",
+      "device_parent": "FPGA-I2C57"
+    },
+    "dev_attr": {
+      "display_name": "MAC_LM75_TEMP2(57-0x4F)"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x39",
+        "dev_addr": "0x4f",
+        "dev_type": "wb_lm75"
+      },
+      "attr_list": [
+        {"attr_name": "temp1_high_threshold", "drv_attr_name":"temp1_max"},
+        {"attr_name": "temp1_input"}
+      ]
+    }
+  },
+  "TEMP5": {
+    "dev_info": {
+      "device_type": "TEMP_SENSOR",
+      "device_name": "TEMP5",
+      "device_parent": "FPGA-I2C57"
+    },
+    "dev_attr": {
+      "display_name": "MAC_LM75_TEMP3(57-0x4E)"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x39",
+        "dev_addr": "0x4e",
+        "dev_type": "wb_lm75"
+      },
+      "attr_list": [
+        {"attr_name": "temp1_high_threshold", "drv_attr_name":"temp1_max"},
+        {"attr_name": "temp1_input"}
+      ]
+    }
+  },
+  "TEMP8": {
+    "dev_info": {
+      "device_type": "TEMP_SENSOR",
+      "device_name": "TEMP8"
+    },
+    "dev_attr": {
+      "display_name": "CPU_TEMP"
+    },
+    "i2c": {
+      "path_info": {
+        "sysfs_base_path": "/sys/class/hwmon/hwmon1"
+      },
+      "attr_list": [
+        {"attr_name": "temp1_high_crit_threshold", "drv_attr_name":"temp1_crit"},
+        {"attr_name": "temp1_high_threshold", "drv_attr_name":"temp1_max"},
+        {"attr_name": "temp1_input"}
+      ]
+    }
+  },
+  "PSU2": {
+    "dev_info": {
+      "device_type": "PSU",
+      "device_name": "PSU2",
+      "device_parent": "FPGA-I2C58"
+    },
+    "dev_attr": {
+      "dev_idx": "2",
+      "num_psu_fans": "1"
+    },
+    "i2c": {
+      "interface": [{
+          "itf": "pmbus",
+          "dev": "PSU2-PMBUS"
+        },
+        {
+          "itf": "eeprom",
+          "dev": "PSU2-EEPROM"
+        }
+      ]
+    }
+  },
+  "PSU2-PMBUS": {
+    "dev_info": {
+      "device_type": "PSU-PMBUS",
+      "device_name": "PSU2-PMBUS",
+      "device_parent": "FPGA-I2C58",
+      "virt_parent": "PSU2"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x3a",
+        "dev_addr": "0x58",
+        "dev_type": "psu_pmbus"
+      },
+      "attr_list": [
+        {
+          "attr_name": "psu_present",
+          "attr_devtype": "cpld",
+          "attr_devaddr":"0x1d",
+          "attr_offset":"0x34",
+          "attr_mask": "0x1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "psu_power_good",
+          "attr_devtype": "cpld",
+          "attr_devaddr":"0x1d",
+          "attr_offset":"0x34",
+          "attr_mask": "0x2",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "psu_i_out",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x8c",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_p_out",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x96",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_fan1_speed_rpm",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x90",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_temp1_input",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x8d",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_p_out_max",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0xa7",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_v_in",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x88",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_i_in",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x89",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_p_in",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x97",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_v_out",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x8b",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_v_out_min",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0xa4",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_v_out_max",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0xa5",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        }
+      ]
+    }
+  },
+  "PSU2-EEPROM": {
+    "dev_info": {
+      "device_type": "PSU-EEPROM",
+      "device_name": "PSU2-EEPROM",
+      "device_parent": "FPGA-I2C58",
+      "virt_parent": "PSU2"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x3a",
+        "dev_addr": "0x50",
+        "dev_type": "psu_eeprom"
+      },
+      "attr_list": [
+        {
+          "attr_name": "psu_serial_num",
+          "attr_devaddr": "0x50",
+          "attr_devtype": "eeprom",
+          "attr_offset": "0x38",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "20"
+        },
+        {
+          "attr_name": "psu_model_name",
+          "attr_devaddr": "0x50",
+          "attr_devtype": "eeprom",
+          "attr_offset": "0x25",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "15"
+        },
+        {
+          "attr_name": "psu_mfr_id",
+          "attr_devaddr": "0x50",
+          "attr_devtype": "eeprom",
+          "attr_offset": "0x0c",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "7"
+        },
+        {
+          "attr_name": "psu_fan_dir",
+          "attr_devaddr": "0x50",
+          "attr_devtype": "eeprom",
+          "attr_offset": "0x25",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "15"
+        }
+      ]
+    }
+  },
+  "PSU1": {
+    "dev_info": {
+      "device_type": "PSU",
+      "device_name": "PSU1",
+      "device_parent": "FPGA-I2C59"
+    },
+    "dev_attr": {
+      "dev_idx": "1",
+      "num_psu_fans": "1"
+    },
+    "i2c": {
+      "interface": [{
+          "itf": "pmbus",
+          "dev": "PSU1-PMBUS"
+        },
+        {
+          "itf": "eeprom",
+          "dev": "PSU1-EEPROM"
+        }
+      ]
+    }
+  },
+  "PSU1-PMBUS": {
+    "dev_info": {
+      "device_type": "PSU-PMBUS",
+      "device_name": "PSU1-PMBUS",
+      "device_parent": "FPGA-I2C59",
+      "virt_parent": "PSU1"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x3b",
+        "dev_addr": "0x58",
+        "dev_type": "psu_pmbus"
+      },
+      "attr_list": [
+        {
+          "attr_name": "psu_present",
+          "attr_devtype": "cpld",
+          "attr_devaddr":"0x1d",
+          "attr_offset":"0x34",
+          "attr_mask": "0x10",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "psu_power_good",
+          "attr_devtype": "cpld",
+          "attr_devaddr":"0x1d",
+          "attr_offset":"0x34",
+          "attr_mask": "0x20",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "psu_i_out",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x8c",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_p_out",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x96",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_fan1_speed_rpm",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x90",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_temp1_input",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x8d",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_p_out_max",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0xa7",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_v_in",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x88",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_i_in",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x89",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_p_in",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x97",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_v_out",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0x8b",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_v_out_min",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0xa4",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "psu_v_out_max",
+          "attr_devaddr": "0x58",
+          "attr_devtype": "pmbus",
+          "attr_offset": "0xa5",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "2"
+        }
+      ]
+    }
+  },
+  "PSU1-EEPROM": {
+    "dev_info": {
+      "device_type": "PSU-EEPROM",
+      "device_name": "PSU1-EEPROM",
+      "device_parent": "FPGA-I2C59",
+      "virt_parent": "PSU1"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x3b",
+        "dev_addr": "0x50",
+        "dev_type": "psu_eeprom"
+      },
+      "attr_list": [
+        {
+          "attr_name": "psu_serial_num",
+          "attr_devaddr": "0x50",
+          "attr_devtype": "eeprom",
+          "attr_offset": "0x38",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "20"
+        },
+        {
+          "attr_name": "psu_model_name",
+          "attr_devaddr": "0x50",
+          "attr_devtype": "eeprom",
+          "attr_offset": "0x25",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "15"
+        },
+        {
+          "attr_name": "psu_mfr_id",
+          "attr_devaddr": "0x50",
+          "attr_devtype": "eeprom",
+          "attr_offset": "0x0c",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "7"
+        },
+        {
+          "attr_name": "psu_fan_dir",
+          "attr_devaddr": "0x50",
+          "attr_devtype": "eeprom",
+          "attr_offset": "0x25",
+          "attr_mask": "0x0",
+          "attr_cmpval": "0xff",
+          "attr_len": "15"
+        }
+      ]
+    }
+  },
+
+  "FAN-CTRL": {
+    "dev_info": {
+      "device_type": "FAN",
+      "device_name": "FAN-CTRL",
+      "device_parent": "FPGA-I2C28"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x1c",
+        "dev_addr": "0x3d",
+        "dev_type": "fan_cpld"
+      },
+      "dev_attr": {
+        "num_fantrays": "6"
+      },
+      "attr_list": [
+        {
+          "attr_name": "fan1_present",
+          "attr_offset": "0x37",
+          "attr_mask": "0x20",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan2_present",
+          "attr_offset": "0x37",
+          "attr_mask": "0x20",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan3_present",
+          "attr_offset": "0x37",
+          "attr_mask": "0x10",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan4_present",
+          "attr_offset": "0x37",
+          "attr_mask": "0x10",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan5_present",
+          "attr_offset": "0x37",
+          "attr_mask": "0x8",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan6_present",
+          "attr_offset": "0x37",
+          "attr_mask": "0x8",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan7_present",
+          "attr_offset": "0x37",
+          "attr_mask": "0x4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan8_present",
+          "attr_offset": "0x37",
+          "attr_mask": "0x4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan9_present",
+          "attr_offset": "0x37",
+          "attr_mask": "0x02",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan10_present",
+          "attr_offset": "0x37",
+          "attr_mask": "0x02",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan11_present",
+          "attr_offset": "0x37",
+          "attr_mask": "0x01",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan12_present",
+          "attr_offset": "0x37",
+          "attr_mask": "0x01",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan1_input",
+          "attr_offset": "0x70",
+          "attr_mult": "1",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "fan2_input",
+          "attr_offset": "0x7c",
+          "attr_mult": "1",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "fan3_input",
+          "attr_offset": "0x6e",
+          "attr_mult": "1",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "fan4_input",
+          "attr_offset": "0x7a",
+          "attr_mult": "1",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "fan5_input",
+          "attr_offset": "0x6c",
+          "attr_mult": "1",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "fan6_input",
+          "attr_offset": "0x78",
+          "attr_mult": "1",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "fan7_input",
+          "attr_offset": "0x6a",
+          "attr_mult": "1",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "fan8_input",
+          "attr_offset": "0x76",
+          "attr_mult": "1",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "fan9_input",
+          "attr_offset": "0x68",
+          "attr_mult": "1",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "fan10_input",
+          "attr_offset": "0x74",
+          "attr_mult": "1",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "fan11_input",
+          "attr_offset": "0x66",
+          "attr_mult": "1",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "fan12_input",
+          "attr_offset": "0x72",
+          "attr_mult": "1",
+          "attr_len": "2"
+        },
+        {
+          "attr_name": "fan1_pwm",
+          "attr_offset": "0x65",
+          "attr_mask": "0xff",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan2_pwm",
+          "attr_offset": "0x65",
+          "attr_mask": "0xff",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan3_pwm",
+          "attr_offset": "0x64",
+          "attr_mask": "0xff",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan4_pwm",
+          "attr_offset": "0x64",
+          "attr_mask": "0xff",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan5_pwm",
+          "attr_offset": "0x63",
+          "attr_mask": "0xff",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan6_pwm",
+          "attr_offset": "0x63",
+          "attr_mask": "0xff",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan7_pwm",
+          "attr_offset": "0x62",
+          "attr_mask": "0xff",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan8_pwm",
+          "attr_offset": "0x62",
+          "attr_mask": "0xff",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan9_pwm",
+          "attr_offset": "0x61",
+          "attr_mask": "0xff",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan10_pwm",
+          "attr_offset": "0x61",
+          "attr_mask": "0xff",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan11_pwm",
+          "attr_offset": "0x60",
+          "attr_mask": "0xff",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan12_pwm",
+          "attr_offset": "0x60",
+          "attr_mask": "0xff",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan1_fault",
+          "attr_offset": "0x38",
+          "attr_mask": "0x20",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan2_fault",
+          "attr_offset": "0x39",
+          "attr_mask": "0x20",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan3_fault",
+          "attr_offset": "0x38",
+          "attr_mask": "0x10",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan4_fault",
+          "attr_offset": "0x39",
+          "attr_mask": "0x10",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan5_fault",
+          "attr_offset": "0x38",
+          "attr_mask": "0x08",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan6_fault",
+          "attr_offset": "0x39",
+          "attr_mask": "0x8",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan7_fault",
+          "attr_offset": "0x38",
+          "attr_mask": "0x4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan8_fault",
+          "attr_offset": "0x39",
+          "attr_mask": "0x4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan9_fault",
+          "attr_offset": "0x38",
+          "attr_mask": "0x2",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan10_fault",
+          "attr_offset": "0x39",
+          "attr_mask": "0x2",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan11_fault",
+          "attr_offset": "0x38",
+          "attr_mask": "0x1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "fan12_fault",
+          "attr_offset": "0x39",
+          "attr_mask": "0x1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+
+  "SYS_LED": {
+    "dev_info": {
+      "device_type": "LED",
+      "device_name": "SYS_LED"
+    },
+    "dev_attr": {
+      "index": "0",
+      "flag": "ro"
+    },
+    "i2c": {
+      "attr_list": [
+        {
+          "attr_name": "off",
+          "attr_devtype": "cpld",
+          "attr_devname": "MAC_CPLDB",
+          "bits": "3:0",
+          "value": "0x0",
+          "swpld_addr": "0x2d",
+          "swpld_addr_offset": "0x40"
+        },
+        {
+          "attr_name": "green",
+          "attr_devtype": "cpld",
+          "attr_devname": "MAC_CPLDB",
+          "bits": "3:0",
+          "value": "0x6",
+          "swpld_addr": "0x2d",
+          "swpld_addr_offset": "0x40"
+        },
+        {
+          "attr_name": "amber",
+          "attr_devtype": "cpld",
+          "attr_devname": "MAC_CPLDB",
+          "bits": "3:0",
+          "value": "0x3",
+          "swpld_addr": "0x2d",
+          "swpld_addr_offset": "0x40"
+        },
+        {
+          "attr_name": "red",
+          "attr_devtype": "cpld",
+          "attr_devname": "MAC_CPLDB",
+          "bits": "3:0",
+          "value": "0x5",
+          "swpld_addr": "0x2d",
+          "swpld_addr_offset": "0x40"
+        }
+      ]
+    }
+  },
+  "PSU_LED": {
+    "dev_info": {
+      "device_type": "LED",
+      "device_name": "PSU_LED"
+    },
+    "dev_attr": {
+      "index": "0",
+      "flag": "ro"
+    },
+    "i2c": {
+      "attr_list": [
+        {
+          "attr_name": "off",
+          "attr_devtype": "cpld",
+          "attr_devname": "MAC_CPLDB",
+          "bits": "3:0",
+          "value": "0x0",
+          "swpld_addr": "0x2d",
+          "swpld_addr_offset": "0x43"
+        },
+        {
+          "attr_name": "green",
+          "attr_devtype": "cpld",
+          "attr_devname": "MAC_CPLDB",
+          "bits": "3:0",
+          "value": "0x6",
+          "swpld_addr": "0x2d",
+          "swpld_addr_offset": "0x43"
+        },
+        {
+          "attr_name": "amber",
+          "attr_devtype": "cpld",
+          "attr_devname": "MAC_CPLDB",
+          "bits": "3:0",
+          "value": "0x3",
+          "swpld_addr": "0x2d",
+          "swpld_addr_offset": "0x43"
+        },
+        {
+          "attr_name": "red",
+          "attr_devtype": "cpld",
+          "attr_devname": "MAC_CPLDB",
+          "bits": "3:0",
+          "value": "0x5",
+          "swpld_addr": "0x2d",
+          "swpld_addr_offset": "0x43"
+        }
+      ]
+    }
+  },
+  "FAN_LED": {
+    "dev_info": {
+      "device_type": "LED",
+      "device_name": "FAN_LED"
+    },
+    "dev_attr": {
+      "index": "0",
+      "flag": "ro"
+    },
+    "i2c": {
+      "attr_list": [
+        {
+          "attr_name": "off",
+          "attr_devtype": "cpld",
+          "attr_devname": "MAC_CPLDB",
+          "bits": "3:0",
+          "value": "0x0",
+          "swpld_addr": "0x2d",
+          "swpld_addr_offset": "0x42"
+        },
+        {
+          "attr_name": "green",
+          "attr_devtype": "cpld",
+          "attr_devname": "MAC_CPLDB",
+          "bits": "3:0",
+          "value": "0x6",
+          "swpld_addr": "0x2d",
+          "swpld_addr_offset": "0x42"
+        },
+        {
+          "attr_name": "amber",
+          "attr_devtype": "cpld",
+          "attr_devname": "MAC_CPLDB",
+          "bits": "3:0",
+          "value": "0x3",
+          "swpld_addr": "0x2d",
+          "swpld_addr_offset": "0x42"
+        },
+        {
+          "attr_name": "red",
+          "attr_devtype": "cpld",
+          "attr_devname": "MAC_CPLDB",
+          "bits": "3:0",
+          "value": "0x5",
+          "swpld_addr": "0x2d",
+          "swpld_addr_offset": "0x42"
+        }
+      ]
+    }
+  },
+  "FANTRAY1_LED": {
+    "dev_info": {
+      "device_type": "LED",
+      "device_name": "FANTRAY_LED"
+    },
+    "dev_attr": {
+      "index": "0",
+      "flag": "ro"
+    },
+    "i2c": {
+      "attr_list": [
+        {
+          "attr_name": "off",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x0",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x41"
+        },
+        {
+          "attr_name": "green",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x4",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x41"
+        },
+        {
+          "attr_name": "amber",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x6",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x41"
+        },
+        {
+          "attr_name": "red",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x2",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x41"
+        }
+      ]
+    }
+  },
+  "FANTRAY2_LED": {
+    "dev_info": {
+      "device_type": "LED",
+      "device_name": "FANTRAY_LED"
+    },
+    "dev_attr": {
+      "index": "0",
+      "flag": "ro"
+    },
+    "i2c": {
+      "attr_list": [
+        {
+          "attr_name": "off",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x0",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x40"
+        },
+        {
+          "attr_name": "green",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x4",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x40"
+        },
+        {
+          "attr_name": "amber",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x6",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x40"
+        },
+        {
+          "attr_name": "red",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x2",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x40"
+        }
+      ]
+    }
+  },
+  "FANTRAY3_LED": {
+    "dev_info": {
+      "device_type": "LED",
+      "device_name": "FANTRAY_LED"
+    },
+    "dev_attr": {
+      "index": "0",
+      "flag": "ro"
+    },
+    "i2c": {
+      "attr_list": [
+        {
+          "attr_name": "off",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x0",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3f"
+        },
+        {
+          "attr_name": "green",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x4",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3f"
+        },
+        {
+          "attr_name": "amber",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x6",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3f"
+        },
+        {
+          "attr_name": "red",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x2",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3f"
+        }
+      ]
+    }
+  },
+  "FANTRAY4_LED": {
+    "dev_info": {
+      "device_type": "LED",
+      "device_name": "FANTRAY_LED"
+    },
+    "dev_attr": {
+      "index": "0",
+      "flag": "ro"
+    },
+    "i2c": {
+      "attr_list": [
+        {
+          "attr_name": "off",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x0",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3e"
+        },
+        {
+          "attr_name": "green",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x4",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3e"
+        },
+        {
+          "attr_name": "amber",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x6",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3e"
+        },
+        {
+          "attr_name": "red",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x2",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3e"
+        }
+      ]
+    }
+  },
+  "FANTRAY5_LED": {
+    "dev_info": {
+      "device_type": "LED",
+      "device_name": "FANTRAY_LED"
+    },
+    "dev_attr": {
+      "index": "0",
+      "flag": "ro"
+    },
+    "i2c": {
+      "attr_list": [
+        {
+          "attr_name": "off",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x0",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3d"
+        },
+        {
+          "attr_name": "green",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x4",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3d"
+        },
+        {
+          "attr_name": "amber",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x6",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3d"
+        },
+        {
+          "attr_name": "red",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x2",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3d"
+        }
+      ]
+    }
+  },
+  "FANTRAY6_LED": {
+    "dev_info": {
+      "device_type": "LED",
+      "device_name": "FANTRAY_LED"
+    },
+    "dev_attr": {
+      "index": "0",
+      "flag": "ro"
+    },
+    "i2c": {
+      "attr_list": [
+        {
+          "attr_name": "off",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x0",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3c"
+        },
+        {
+          "attr_name": "green",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x4",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3c"
+        },
+        {
+          "attr_name": "amber",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x6",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3c"
+        },
+        {
+          "attr_name": "red",
+          "attr_devtype": "cpld",
+          "attr_devname": "FAN-CTRL",
+          "bits": "2:0",
+          "value": "0x2",
+          "swpld_addr": "0x3d",
+          "swpld_addr_offset": "0x3c"
+        }
+      ]
+    }
+  },
+
+  "COMPONENT1": {
+    "comp_attr": {
+      "name": "CPU_CPLD",
+      "type": "cpld",
+      "description": "Used for system power"
+    },
+    "attr_list": [
+         {"attr_name":"version", "get_cmd": "xxd -l 4 -g 1 /dev/cpld0 | awk '{print $2 $3 $4 $5}'" }
+    ]
+  },
+  "COMPONENT2": {
+    "comp_attr": {
+      "name": "CTRL_CPLD",
+      "type": "cpld",
+      "description": "Used for base functions"
+    },
+    "attr_list": [
+         {"attr_name":"version", "get_cmd": "xxd -l 4 -g 1 /dev/cpld1 | awk '{print $2 $3 $4 $5}'" }
+    ]
+  },
+  "COMPONENT3": {
+    "comp_attr": {
+      "name": "MAC_CPLDA",
+      "type": "cpld",
+      "description": "Used for sff modules"
+    },
+    "attr_list": [
+         {"attr_name":"version", "get_cmd": "xxd -l 4 -g 1 /dev/cpld2 | awk '{print $2 $3 $4 $5}'" }
+    ]
+  },
+  "COMPONENT4": {
+    "comp_attr": {
+      "name": "MAC_CPLDB",
+      "type": "cpld",
+      "description": "Used for sff modules"
+    },
+    "attr_list": [
+         {"attr_name":"version", "get_cmd": "xxd -l 4 -g 1 /dev/cpld3 | awk '{print $2 $3 $4 $5}'" }
+    ]
+  },
+  "COMPONENT5": {
+    "comp_attr": {
+      "name": "FAN_CPLD",
+      "type": "cpld",
+      "description": "Used for fan modules"
+    },
+    "attr_list": [
+         {"attr_name":"version", "get_cmd": "xxd -l 4 -g 1 /dev/cpld4 | awk '{print $2 $3 $4 $5}'" }
+    ]
+  },
+  "COMPONENT6": {
+    "comp_attr": {
+      "name": "MAC_FPGA",
+      "type": "cpld",
+      "description": "Used for base functions"
+    },
+    "attr_list": [
+         {"attr_name":"version", "get_cmd": "xxd -l 4 -g 1 /dev/fpga0 | awk '{print $5 $4 $3 $2}'" }
+    ]
+  },
+  "COMPONENT7": {
+    "comp_attr": {
+      "name": "BIOS",
+      "type": "bios",
+      "description": "Performs initialization of hardware components during booting"
+    },
+    "attr_list": [
+         {"attr_name":"version", "get_cmd": "echo `dmidecode -s bios-version`" }
+    ]
+  },
+  "FPGA-I2C63": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C63",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x3f"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT3"
+        }
+      ]
+    }
+  },
+  "PORT3": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT3",
+      "device_parent": "FPGA-I2C63"
+    },
+    "dev_attr": {
+      "dev_idx": "3"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT3-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT3-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT3-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT3-EEPROM",
+      "device_parent": "FPGA-I2C63",
+      "virt_parent": "PORT3"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x3f",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT3-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT3-CTRL",
+      "device_parent": "FPGA-I2C63",
+      "virt_parent": "PORT3"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x3f",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4e",
+          "attr_mask": "0",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "0",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x12",
+          "attr_mask": "0",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "0",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C64": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C64",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x40"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT4"
+        }
+      ]
+    }
+  },
+  "PORT4": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT4",
+      "device_parent": "FPGA-I2C64"
+    },
+    "dev_attr": {
+      "dev_idx": "4"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT4-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT4-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT4-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT4-EEPROM",
+      "device_parent": "FPGA-I2C64",
+      "virt_parent": "PORT4"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x40",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT4-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT4-CTRL",
+      "device_parent": "FPGA-I2C64",
+      "virt_parent": "PORT4"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x40",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4e",
+          "attr_mask": "1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x12",
+          "attr_mask": "1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "1",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C65": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C65",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x41"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT1"
+        }
+      ]
+    }
+  },
+  "PORT1": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT1",
+      "device_parent": "FPGA-I2C65"
+    },
+    "dev_attr": {
+      "dev_idx": "1"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT1-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT1-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT1-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT1-EEPROM",
+      "device_parent": "FPGA-I2C65",
+      "virt_parent": "PORT1"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x41",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT1-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT1-CTRL",
+      "device_parent": "FPGA-I2C65",
+      "virt_parent": "PORT1"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x41",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4e",
+          "attr_mask": "2",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "2",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x12",
+          "attr_mask": "2",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "2",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C66": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C66",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x42"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT2"
+        }
+      ]
+    }
+  },
+  "PORT2": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT2",
+      "device_parent": "FPGA-I2C66"
+    },
+    "dev_attr": {
+      "dev_idx": "2"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT2-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT2-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT2-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT2-EEPROM",
+      "device_parent": "FPGA-I2C66",
+      "virt_parent": "PORT2"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x42",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT2-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT2-CTRL",
+      "device_parent": "FPGA-I2C66",
+      "virt_parent": "PORT2"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x42",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4e",
+          "attr_mask": "3",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "3",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x12",
+          "attr_mask": "3",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "3",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C67": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C67",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x43"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT5"
+        }
+      ]
+    }
+  },
+  "PORT5": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT5",
+      "device_parent": "FPGA-I2C67"
+    },
+    "dev_attr": {
+      "dev_idx": "5"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT5-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT5-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT5-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT5-EEPROM",
+      "device_parent": "FPGA-I2C67",
+      "virt_parent": "PORT5"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x43",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT5-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT5-CTRL",
+      "device_parent": "FPGA-I2C67",
+      "virt_parent": "PORT5"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x43",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4e",
+          "attr_mask": "4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x12",
+          "attr_mask": "4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "4",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C68": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C68",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x44"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT6"
+        }
+      ]
+    }
+  },
+  "PORT6": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT6",
+      "device_parent": "FPGA-I2C68"
+    },
+    "dev_attr": {
+      "dev_idx": "6"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT6-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT6-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT6-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT6-EEPROM",
+      "device_parent": "FPGA-I2C68",
+      "virt_parent": "PORT6"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x44",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT6-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT6-CTRL",
+      "device_parent": "FPGA-I2C68",
+      "virt_parent": "PORT6"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x44",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4e",
+          "attr_mask": "5",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "5",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x12",
+          "attr_mask": "5",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "5",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C69": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C69",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x45"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT7"
+        }
+      ]
+    }
+  },
+  "PORT7": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT7",
+      "device_parent": "FPGA-I2C69"
+    },
+    "dev_attr": {
+      "dev_idx": "7"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT7-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT7-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT7-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT7-EEPROM",
+      "device_parent": "FPGA-I2C69",
+      "virt_parent": "PORT7"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x45",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT7-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT7-CTRL",
+      "device_parent": "FPGA-I2C69",
+      "virt_parent": "PORT7"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x45",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4e",
+          "attr_mask": "6",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "6",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x12",
+          "attr_mask": "6",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "6",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C70": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C70",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x46"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT8"
+        }
+      ]
+    }
+  },
+  "PORT8": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT8",
+      "device_parent": "FPGA-I2C70"
+    },
+    "dev_attr": {
+      "dev_idx": "8"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT8-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT8-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT8-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT8-EEPROM",
+      "device_parent": "FPGA-I2C70",
+      "virt_parent": "PORT8"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x46",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT8-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT8-CTRL",
+      "device_parent": "FPGA-I2C70",
+      "virt_parent": "PORT8"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x46",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4e",
+          "attr_mask": "7",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "7",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x12",
+          "attr_mask": "7",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "7",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C71": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C71",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x47"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT9"
+        }
+      ]
+    }
+  },
+  "PORT9": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT9",
+      "device_parent": "FPGA-I2C71"
+    },
+    "dev_attr": {
+      "dev_idx": "9"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT9-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT9-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT9-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT9-EEPROM",
+      "device_parent": "FPGA-I2C71",
+      "virt_parent": "PORT9"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x47",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT9-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT9-CTRL",
+      "device_parent": "FPGA-I2C71",
+      "virt_parent": "PORT9"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x47",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4f",
+          "attr_mask": "0",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x23",
+          "attr_mask": "0",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x13",
+          "attr_mask": "0",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "0",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C72": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C72",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x48"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT10"
+        }
+      ]
+    }
+  },
+  "PORT10": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT10",
+      "device_parent": "FPGA-I2C72"
+    },
+    "dev_attr": {
+      "dev_idx": "10"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT10-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT10-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT10-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT10-EEPROM",
+      "device_parent": "FPGA-I2C72",
+      "virt_parent": "PORT10"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x48",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT10-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT10-CTRL",
+      "device_parent": "FPGA-I2C72",
+      "virt_parent": "PORT10"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x48",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4f",
+          "attr_mask": "1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x23",
+          "attr_mask": "1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x13",
+          "attr_mask": "1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "1",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C73": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C73",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x49"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT11"
+        }
+      ]
+    }
+  },
+  "PORT11": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT11",
+      "device_parent": "FPGA-I2C73"
+    },
+    "dev_attr": {
+      "dev_idx": "11"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT11-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT11-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT11-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT11-EEPROM",
+      "device_parent": "FPGA-I2C73",
+      "virt_parent": "PORT11"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x49",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT11-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT11-CTRL",
+      "device_parent": "FPGA-I2C73",
+      "virt_parent": "PORT11"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x49",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4f",
+          "attr_mask": "2",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x23",
+          "attr_mask": "2",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x13",
+          "attr_mask": "2",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "2",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C74": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C74",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x4a"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT12"
+        }
+      ]
+    }
+  },
+  "PORT12": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT12",
+      "device_parent": "FPGA-I2C74"
+    },
+    "dev_attr": {
+      "dev_idx": "12"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT12-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT12-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT12-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT12-EEPROM",
+      "device_parent": "FPGA-I2C74",
+      "virt_parent": "PORT12"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x4a",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT12-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT12-CTRL",
+      "device_parent": "FPGA-I2C74",
+      "virt_parent": "PORT12"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x4a",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4f",
+          "attr_mask": "3",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x23",
+          "attr_mask": "3",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x13",
+          "attr_mask": "3",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "3",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C75": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C75",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x4b"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT13"
+        }
+      ]
+    }
+  },
+  "PORT13": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT13",
+      "device_parent": "FPGA-I2C75"
+    },
+    "dev_attr": {
+      "dev_idx": "13"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT13-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT13-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT13-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT13-EEPROM",
+      "device_parent": "FPGA-I2C75",
+      "virt_parent": "PORT13"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x4b",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT13-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT13-CTRL",
+      "device_parent": "FPGA-I2C75",
+      "virt_parent": "PORT13"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x4b",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4f",
+          "attr_mask": "4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x23",
+          "attr_mask": "4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x13",
+          "attr_mask": "4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "4",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C76": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C76",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x4c"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT14"
+        }
+      ]
+    }
+  },
+  "PORT14": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT14",
+      "device_parent": "FPGA-I2C76"
+    },
+    "dev_attr": {
+      "dev_idx": "14"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT14-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT14-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT14-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT14-EEPROM",
+      "device_parent": "FPGA-I2C76",
+      "virt_parent": "PORT14"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x4c",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT14-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT14-CTRL",
+      "device_parent": "FPGA-I2C76",
+      "virt_parent": "PORT14"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x4c",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4f",
+          "attr_mask": "5",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x23",
+          "attr_mask": "5",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x13",
+          "attr_mask": "5",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "5",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C77": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C77",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x4d"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT15"
+        }
+      ]
+    }
+  },
+  "PORT15": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT15",
+      "device_parent": "FPGA-I2C77"
+    },
+    "dev_attr": {
+      "dev_idx": "15"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT15-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT15-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT15-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT15-EEPROM",
+      "device_parent": "FPGA-I2C77",
+      "virt_parent": "PORT15"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x4d",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT15-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT15-CTRL",
+      "device_parent": "FPGA-I2C77",
+      "virt_parent": "PORT15"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x4d",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4f",
+          "attr_mask": "6",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x23",
+          "attr_mask": "6",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x13",
+          "attr_mask": "6",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "6",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C78": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C78",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x4e"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT16"
+        }
+      ]
+    }
+  },
+  "PORT16": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT16",
+      "device_parent": "FPGA-I2C78"
+    },
+    "dev_attr": {
+      "dev_idx": "16"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT16-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT16-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT16-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT16-EEPROM",
+      "device_parent": "FPGA-I2C78",
+      "virt_parent": "PORT16"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x4e",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT16-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT16-CTRL",
+      "device_parent": "FPGA-I2C78",
+      "virt_parent": "PORT16"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x4e",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x4f",
+          "attr_mask": "7",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x23",
+          "attr_mask": "7",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x13",
+          "attr_mask": "7",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDB",
+          "attr_devaddr": "0x2d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "7",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C79": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C79",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x4f"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT17"
+        }
+      ]
+    }
+  },
+  "PORT17": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT17",
+      "device_parent": "FPGA-I2C79"
+    },
+    "dev_attr": {
+      "dev_idx": "17"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT17-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT17-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT17-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT17-EEPROM",
+      "device_parent": "FPGA-I2C79",
+      "virt_parent": "PORT17"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x4f",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT17-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT17-CTRL",
+      "device_parent": "FPGA-I2C79",
+      "virt_parent": "PORT17"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x4f",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "0",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x21",
+          "attr_mask": "0",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x18",
+          "attr_mask": "0",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x37",
+          "attr_mask": "0",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C80": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C80",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x50"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT18"
+        }
+      ]
+    }
+  },
+  "PORT18": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT18",
+      "device_parent": "FPGA-I2C80"
+    },
+    "dev_attr": {
+      "dev_idx": "18"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT18-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT18-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT18-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT18-EEPROM",
+      "device_parent": "FPGA-I2C80",
+      "virt_parent": "PORT18"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x50",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT18-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT18-CTRL",
+      "device_parent": "FPGA-I2C80",
+      "virt_parent": "PORT18"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x50",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x21",
+          "attr_mask": "1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x18",
+          "attr_mask": "1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x37",
+          "attr_mask": "1",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C81": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C81",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x51"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT19"
+        }
+      ]
+    }
+  },
+  "PORT19": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT19",
+      "device_parent": "FPGA-I2C81"
+    },
+    "dev_attr": {
+      "dev_idx": "19"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT19-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT19-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT19-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT19-EEPROM",
+      "device_parent": "FPGA-I2C81",
+      "virt_parent": "PORT19"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x51",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT19-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT19-CTRL",
+      "device_parent": "FPGA-I2C81",
+      "virt_parent": "PORT19"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x51",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "2",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x21",
+          "attr_mask": "2",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x18",
+          "attr_mask": "2",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x37",
+          "attr_mask": "2",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C82": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C82",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x52"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT20"
+        }
+      ]
+    }
+  },
+  "PORT20": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT20",
+      "device_parent": "FPGA-I2C82"
+    },
+    "dev_attr": {
+      "dev_idx": "20"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT20-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT20-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT20-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT20-EEPROM",
+      "device_parent": "FPGA-I2C82",
+      "virt_parent": "PORT20"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x52",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT20-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT20-CTRL",
+      "device_parent": "FPGA-I2C82",
+      "virt_parent": "PORT20"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x52",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "3",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x21",
+          "attr_mask": "3",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x18",
+          "attr_mask": "3",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x37",
+          "attr_mask": "3",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C83": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C83",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x53"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT21"
+        }
+      ]
+    }
+  },
+  "PORT21": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT21",
+      "device_parent": "FPGA-I2C83"
+    },
+    "dev_attr": {
+      "dev_idx": "21"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT21-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT21-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT21-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT21-EEPROM",
+      "device_parent": "FPGA-I2C83",
+      "virt_parent": "PORT21"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x53",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT21-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT21-CTRL",
+      "device_parent": "FPGA-I2C83",
+      "virt_parent": "PORT21"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x53",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x21",
+          "attr_mask": "4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x18",
+          "attr_mask": "4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x37",
+          "attr_mask": "4",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C84": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C84",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x54"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT22"
+        }
+      ]
+    }
+  },
+  "PORT22": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT22",
+      "device_parent": "FPGA-I2C84"
+    },
+    "dev_attr": {
+      "dev_idx": "22"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT22-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT22-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT22-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT22-EEPROM",
+      "device_parent": "FPGA-I2C84",
+      "virt_parent": "PORT22"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x54",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT22-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT22-CTRL",
+      "device_parent": "FPGA-I2C84",
+      "virt_parent": "PORT22"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x54",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "5",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x21",
+          "attr_mask": "5",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x18",
+          "attr_mask": "5",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x37",
+          "attr_mask": "5",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C85": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C85",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x55"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT23"
+        }
+      ]
+    }
+  },
+  "PORT23": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT23",
+      "device_parent": "FPGA-I2C85"
+    },
+    "dev_attr": {
+      "dev_idx": "23"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT23-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT23-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT23-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT23-EEPROM",
+      "device_parent": "FPGA-I2C85",
+      "virt_parent": "PORT23"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x55",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT23-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT23-CTRL",
+      "device_parent": "FPGA-I2C85",
+      "virt_parent": "PORT23"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x55",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "6",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x21",
+          "attr_mask": "6",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x18",
+          "attr_mask": "6",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x37",
+          "attr_mask": "6",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C86": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C86",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x56"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT24"
+        }
+      ]
+    }
+  },
+  "PORT24": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT24",
+      "device_parent": "FPGA-I2C86"
+    },
+    "dev_attr": {
+      "dev_idx": "24"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT24-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT24-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT24-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT24-EEPROM",
+      "device_parent": "FPGA-I2C86",
+      "virt_parent": "PORT24"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x56",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT24-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT24-CTRL",
+      "device_parent": "FPGA-I2C86",
+      "virt_parent": "PORT24"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x56",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x32",
+          "attr_mask": "7",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x21",
+          "attr_mask": "7",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x18",
+          "attr_mask": "7",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x37",
+          "attr_mask": "7",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C87": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C87",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x57"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT25"
+        }
+      ]
+    }
+  },
+  "PORT25": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT25",
+      "device_parent": "FPGA-I2C87"
+    },
+    "dev_attr": {
+      "dev_idx": "25"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT25-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT25-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT25-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT25-EEPROM",
+      "device_parent": "FPGA-I2C87",
+      "virt_parent": "PORT25"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x57",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT25-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT25-CTRL",
+      "device_parent": "FPGA-I2C87",
+      "virt_parent": "PORT25"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x57",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "0",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "0",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x19",
+          "attr_mask": "0",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x38",
+          "attr_mask": "0",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C88": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C88",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x58"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT26"
+        }
+      ]
+    }
+  },
+  "PORT26": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT26",
+      "device_parent": "FPGA-I2C88"
+    },
+    "dev_attr": {
+      "dev_idx": "26"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT26-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT26-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT26-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT26-EEPROM",
+      "device_parent": "FPGA-I2C88",
+      "virt_parent": "PORT26"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x58",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT26-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT26-CTRL",
+      "device_parent": "FPGA-I2C88",
+      "virt_parent": "PORT26"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x58",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x19",
+          "attr_mask": "1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x38",
+          "attr_mask": "1",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C89": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C89",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x59"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT27"
+        }
+      ]
+    }
+  },
+  "PORT27": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT27",
+      "device_parent": "FPGA-I2C89"
+    },
+    "dev_attr": {
+      "dev_idx": "27"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT27-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT27-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT27-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT27-EEPROM",
+      "device_parent": "FPGA-I2C89",
+      "virt_parent": "PORT27"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x59",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT27-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT27-CTRL",
+      "device_parent": "FPGA-I2C89",
+      "virt_parent": "PORT27"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x59",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "2",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "2",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x19",
+          "attr_mask": "2",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x38",
+          "attr_mask": "2",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C90": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C90",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x5a"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT28"
+        }
+      ]
+    }
+  },
+  "PORT28": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT28",
+      "device_parent": "FPGA-I2C90"
+    },
+    "dev_attr": {
+      "dev_idx": "28"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT28-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT28-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT28-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT28-EEPROM",
+      "device_parent": "FPGA-I2C90",
+      "virt_parent": "PORT28"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x5a",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT28-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT28-CTRL",
+      "device_parent": "FPGA-I2C90",
+      "virt_parent": "PORT28"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x5a",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "3",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "3",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x19",
+          "attr_mask": "3",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x38",
+          "attr_mask": "3",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C91": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C91",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x5b"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT31"
+        }
+      ]
+    }
+  },
+  "PORT31": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT31",
+      "device_parent": "FPGA-I2C91"
+    },
+    "dev_attr": {
+      "dev_idx": "31"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT31-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT31-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT31-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT31-EEPROM",
+      "device_parent": "FPGA-I2C91",
+      "virt_parent": "PORT31"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x5b",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT31-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT31-CTRL",
+      "device_parent": "FPGA-I2C91",
+      "virt_parent": "PORT31"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x5b",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x19",
+          "attr_mask": "4",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x38",
+          "attr_mask": "4",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C92": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C92",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x5c"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT32"
+        }
+      ]
+    }
+  },
+  "PORT32": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT32",
+      "device_parent": "FPGA-I2C92"
+    },
+    "dev_attr": {
+      "dev_idx": "32"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT32-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT32-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT32-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT32-EEPROM",
+      "device_parent": "FPGA-I2C92",
+      "virt_parent": "PORT32"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x5c",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT32-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT32-CTRL",
+      "device_parent": "FPGA-I2C92",
+      "virt_parent": "PORT32"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x5c",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "5",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "5",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x19",
+          "attr_mask": "5",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x38",
+          "attr_mask": "5",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C93": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C93",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x5d"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT29"
+        }
+      ]
+    }
+  },
+  "PORT29": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT29",
+      "device_parent": "FPGA-I2C93"
+    },
+    "dev_attr": {
+      "dev_idx": "29"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT29-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT29-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT29-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT29-EEPROM",
+      "device_parent": "FPGA-I2C93",
+      "virt_parent": "PORT29"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x5d",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT29-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT29-CTRL",
+      "device_parent": "FPGA-I2C93",
+      "virt_parent": "PORT29"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x5d",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "6",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "6",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x19",
+          "attr_mask": "6",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x38",
+          "attr_mask": "6",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C94": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C94",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x5e"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT30"
+        }
+      ]
+    }
+  },
+  "PORT30": {
+    "dev_info": {
+      "device_type": "QSFP-DD",
+      "device_name": "PORT30",
+      "device_parent": "FPGA-I2C94"
+    },
+    "dev_attr": {
+      "dev_idx": "30"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT30-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT30-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT30-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT30-EEPROM",
+      "device_parent": "FPGA-I2C94",
+      "virt_parent": "PORT30"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x5e",
+        "dev_addr": "0x50",
+        "dev_type": "optoe3"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT30-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT30-CTRL",
+      "device_parent": "FPGA-I2C94",
+      "virt_parent": "PORT30"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x5e",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x33",
+          "attr_mask": "7",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_reset",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x22",
+          "attr_mask": "7",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_intr_status",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x19",
+          "attr_mask": "7",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_lpmode",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x38",
+          "attr_mask": "7",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C95": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C95",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x5f"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT34"
+        }
+      ]
+    }
+  },
+  "PORT34": {
+    "dev_info": {
+      "device_type": "SFP28",
+      "device_name": "PORT34",
+      "device_parent": "FPGA-I2C95"
+    },
+    "dev_attr": {
+      "dev_idx": "34"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT34-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT34-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT34-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT34-EEPROM",
+      "device_parent": "FPGA-I2C95",
+      "virt_parent": "PORT34"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x5f",
+        "dev_addr": "0x50",
+        "dev_type": "optoe2"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT34-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT34-CTRL",
+      "device_parent": "FPGA-I2C95",
+      "virt_parent": "PORT34"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x5f",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x46",
+          "attr_mask": "0",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_rxlos",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x47",
+          "attr_mask": "0",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_txfault",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x48",
+          "attr_mask": "0",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_txdisable",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x50",
+          "attr_mask": "0",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  },
+  "FPGA-I2C96": {
+    "dev_info": {
+      "device_type": "FPGA-I2C",
+      "device_name": "FPGA-I2C96",
+      "device_parent": "SYSTEM"
+    },
+    "i2c": {
+      "topo_info": {
+        "dev_addr": "0x60"
+      },
+      "DEVICES": [
+        {
+          "dev": "PORT33"
+        }
+      ]
+    }
+  },
+  "PORT33": {
+    "dev_info": {
+      "device_type": "SFP28",
+      "device_name": "PORT33",
+      "device_parent": "FPGA-I2C96"
+    },
+    "dev_attr": {
+      "dev_idx": "33"
+    },
+    "i2c": {
+      "interface": [
+        {
+          "itf": "eeprom",
+          "dev": "PORT33-EEPROM"
+        },
+        {
+          "itf": "control",
+          "dev": "PORT33-CTRL"
+        }
+      ]
+    }
+  },
+  "PORT33-EEPROM": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT33-EEPROM",
+      "device_parent": "FPGA-I2C96",
+      "virt_parent": "PORT33"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x60",
+        "dev_addr": "0x50",
+        "dev_type": "optoe2"
+      },
+      "attr_list": [
+        {
+          "attr_name": "eeprom"
+        }
+      ]
+    }
+  },
+  "PORT33-CTRL": {
+    "dev_info": {
+      "device_type": "",
+      "device_name": "PORT33-CTRL",
+      "device_parent": "FPGA-I2C96",
+      "virt_parent": "PORT33"
+    },
+    "i2c": {
+      "topo_info": {
+        "parent_bus": "0x60",
+        "dev_addr": "0x53",
+        "dev_type": "pddf_xcvr"
+      },
+      "attr_list": [
+        {
+          "attr_name": "xcvr_present",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x46",
+          "attr_mask": "1",
+          "attr_cmpval": "0x0",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_rxlos",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x47",
+          "attr_mask": "1",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_txfault",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x48",
+          "attr_mask": "1",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        },
+        {
+          "attr_name": "xcvr_txdisable",
+          "attr_devname": "MAC_CPLDA",
+          "attr_devaddr": "0x1d",
+          "attr_devtype": "cpld",
+          "attr_offset": "0x50",
+          "attr_mask": "1",
+          "attr_cmpval": "0x1",
+          "attr_len": "1"
+        }
+      ]
+    }
+  }
+}

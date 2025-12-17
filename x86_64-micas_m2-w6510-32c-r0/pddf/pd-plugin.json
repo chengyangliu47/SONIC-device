@@ -1,0 +1,53 @@
+{
+  "XCVR": {
+    "xcvr_present": {
+      "i2c": {
+        "valmap-QSFP": {
+          "1": true,
+          "0": false
+        }
+      }
+    }
+  },
+  "PSU": {
+    "psu_present": {
+      "i2c": {
+        "valmap": {
+          "1": true,
+          "0": false
+        }
+      }
+    },
+
+    "psu_power_good": {
+      "i2c": {
+        "valmap": {
+          "1": true,
+          "0": false
+        }
+      }
+    },
+
+    "psu_fan_dir": {
+      "i2c": {
+        "valmap": {
+            "CSU550AP-3-500": "exhaust",
+            "DPS-550AB-39 A": "exhaust",
+            "GW-CRPS550N2C": "exhaust",
+            "CSU550AP-3-300": "exhaust",
+            "DPS-550AB-39 B": "exhaust",
+            "CSU550AP-3": "exhaust",
+            "CSU550AP-3-501": "intake",
+            "DPS-550AB-40 A": "intake",
+            "GW-CRPS550N2RC": "intake"
+        }
+      }
+    },
+    "PSU_FAN_MAX_SPEED": "18000"
+  },
+
+  "FAN": {
+    "duty_cycle_to_pwm": "lambda dc: dc*255/100",
+    "pwm_to_duty_cycle": "lambda pwm: pwm*100/255"
+  }
+}

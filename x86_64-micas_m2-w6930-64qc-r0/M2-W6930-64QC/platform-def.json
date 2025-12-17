@@ -1,0 +1,120 @@
+{
+    "comments": "In M2-W6930-64QC, each software lane actually maps to one or two physical lanes in the NPU",
+    "fec-mode": {
+        "Ethernet0-255": {
+            "1": {
+                 "10000":  [ "none", "fc" ],
+                 "25000":  [ "none", "rs" ],
+                 "50000":  [ "rs" ],
+                 "100000": [ "rs" ]
+            },
+            "2":{
+                 "40000":  [ "none", "fc"],
+                 "100000": [ "none","rs" ],
+                 "200000": [ "rs" ]
+            },
+            "4": {
+                 "400000": [ "rs" ]
+            }
+        }
+    },
+    "default-fec-mode": {
+        "Ethernet0-255": {
+            "1": {
+                 "10000": "none",
+                 "25000": "none",
+                 "50000": "rs",
+                 "100000": "rs"
+            },
+            "2": {
+                 "40000": "none",
+                 "100000": "none",
+                 "200000": "rs"
+            },
+            "4": {
+                 "400000": "rs"
+            }
+       }
+    },
+    "native-port-supported-speeds": {
+        "Ethernet0-255": {
+            "4": ["400000"],
+            "2": ["200000","100000","40000"],
+            "1": ["100000","50000","25000","10000"]
+        }
+    },
+    "port_pmap_phy_lanes" : 1,
+    "chips" : {
+        "total-chips": 1,
+        "1": {
+            "total-pipelines": 16,
+            "max-ports": 256,
+            "pipelines": {
+                "1": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet120", "Ethernet124", "Ethernet104", "Ethernet108"]
+                },
+                "2": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet88", "Ethernet12", "Ethernet8", "Ethernet28"]
+                },
+                "3": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet24", "Ethernet44", "Ethernet40", "Ethernet60"]
+                },
+                "4": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet56", "Ethernet76", "Ethernet72", "Ethernet92"]
+                },
+                "5": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet0", "Ethernet4", "Ethernet16", "Ethernet20"]
+                },
+                "6": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet32", "Ethernet36", "Ethernet48", "Ethernet52"]
+                },
+                "7": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet64", "Ethernet68", "Ethernet80", "Ethernet84"]
+                },
+                "8": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet96", "Ethernet100", "Ethernet112", "Ethernet116"]
+                },
+                "9": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet132", "Ethernet128", "Ethernet148", "Ethernet144"]
+                },
+                "10": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet164", "Ethernet160", "Ethernet180", "Ethernet176"]
+                },
+                "11": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet196", "Ethernet192", "Ethernet212", "Ethernet208"]
+                },
+                "12": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet228", "Ethernet224","Ethernet244", "Ethernet240"]
+                },
+                "13": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet184","Ethernet172", "Ethernet200", "Ethernet188"]
+                },
+                "14": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet216", "Ethernet204", "Ethernet232",  "Ethernet220"]
+                },
+                "15": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet248", "Ethernet236", "Ethernet252", "Ethernet168"]
+                },
+                "16": {
+                    "max-ports": 16,
+                    "ports": ["Ethernet152", "Ethernet156", "Ethernet136", "Ethernet140"]
+                }
+            }
+        }
+    }
+}

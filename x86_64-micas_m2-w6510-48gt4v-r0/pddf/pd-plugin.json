@@ -1,0 +1,48 @@
+{
+  "XCVR": {
+    "xcvr_present": {
+      "i2c": {
+        "valmap-SFP": {
+          "1": true,
+          "0": false
+        }
+      }
+    }
+  },
+  "PSU": {
+    "psu_present": {
+      "i2c": {
+        "valmap": {
+          "1": true,
+          "0": false
+        }
+      }
+    },
+
+    "psu_power_good": {
+      "i2c": {
+        "valmap": {
+          "1": true,
+          "0": false
+        }
+      }
+    },
+
+    "psu_fan_dir": {
+        "i2c": {
+          "valmap": {
+            "PA150II-F": "exhaust",
+            "PD150II-F": "exhaust",
+            "PA150II-R": "intake",
+            "PD150II-R": "intake"
+          }
+        }
+      },
+      "PSU_FAN_MAX_SPEED": "NA"
+    },
+
+  "FAN": {
+    "duty_cycle_to_pwm": "lambda dc: dc*255/100",
+    "pwm_to_duty_cycle": "lambda pwm: pwm*100/255"
+  }
+}

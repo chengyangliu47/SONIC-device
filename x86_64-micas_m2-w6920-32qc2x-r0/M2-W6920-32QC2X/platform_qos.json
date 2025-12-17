@@ -1,0 +1,11 @@
+{
+    "QOS_CAPABILITY_TABLE|qos": {
+        "buffer_mode": "lossless",
+        "buffer_dynamic_tuning": "true",
+        "pool_xoff_default": "15728640",
+        "pool_xoff_max": "25165824",
+        "profile_static_th": "66394076",
+        "profile_xoff_min": "58674",
+        "profile_xoff_max": "25165824"
+    }
+}

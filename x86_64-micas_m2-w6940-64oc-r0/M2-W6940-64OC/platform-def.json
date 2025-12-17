@@ -1,0 +1,282 @@
+{
+    "fec-mode": {
+        "Ethernet0-511": {
+            "1": {
+                 "50000":  [ "rs","rs544" ],
+                 "100000": [ "rs","rs544","rs544_2xn" ]
+            },
+            "2": {
+                 "50000": ["none", "rs" ],
+                 "100000": [ "rs","rs544" ],
+                 "200000": [ "rs","rs544","rs544_2xn" ]
+            },
+            "4": {
+                 "100000": [ "none", "rs" ],
+                 "200000": [ "rs","rs544_2xn" ],
+                 "400000": [ "rs","rs544_2xn" ]
+            },
+            "8": ["rs","rs544_2xn" ]
+        }
+    },
+    "default-fec-mode": {
+        "Ethernet0-511": {
+            "1": {
+                 "50000": "rs",
+                 "100000": "rs"
+            },
+            "2": {
+                 "50000": "none",
+                 "100000": "rs",
+                 "200000": "rs"
+            },
+            "4": {
+                 "100000": "none",
+                 "200000": "rs",
+                 "400000": "rs"
+            },
+            "8": "rs"
+        }
+    },
+    "native-port-supported-speeds": {
+        "Ethernet0-511": {
+            "8": ["800000","400000"],
+            "4": ["400000","200000"],
+            "2": ["200000","100000"],
+            "1": ["100000","50000"]
+        }
+    },
+    "port_speedchange_xcvr_ctl" : 1,
+    "chips" : {
+        "total-chips": 1,
+        "1": {
+            "total-pipelines": 32,
+            "max-ports": 320,
+            "pipelines": {
+                "1": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet192",
+                        "Ethernet200"
+                    ]
+                },
+                "2": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet208",
+                        "Ethernet216"
+                    ]
+                },
+                "3": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet0",
+                        "Ethernet8"
+                    ]
+                },
+                "4": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet16",
+                        "Ethernet24"
+                    ]
+                },
+                "5": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet32",
+                        "Ethernet40"
+                    ]
+                },
+                "6": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet48",
+                        "Ethernet56"
+                    ]
+                },
+                "7": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet64",
+                        "Ethernet72"
+                    ]
+                },
+                "8": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet80",
+                        "Ethernet88"
+                    ]
+                },
+                "9": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet96",
+                        "Ethernet104"
+                    ]
+                },
+                "10": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet112",
+                        "Ethernet120"
+                    ]
+                },
+                "11": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet128",
+                        "Ethernet136"
+                    ]
+                },
+                "12": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet144",
+                        "Ethernet152"
+                    ]
+                },
+                "13": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet160",
+                        "Ethernet168"
+                    ]
+                },
+                "14": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet176",
+                        "Ethernet184"
+                    ]
+                },
+                "15": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet240",
+                        "Ethernet248"
+                    ]
+                },
+                "16": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet224",
+                        "Ethernet232"
+                    ]
+                },
+                "17": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet256",
+                        "Ethernet264"
+                    ]
+                },
+                "18": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet272",
+                        "Ethernet280"
+                    ]
+                },
+                "19": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet320",
+                        "Ethernet328"
+                    ]
+                },
+                "20": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet336",
+                        "Ethernet344"
+                    ]
+                },
+                "21": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet352",
+                        "Ethernet360"
+                    ]
+                },
+                "22": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet368",
+                        "Ethernet376"
+                    ]
+                },
+                "23": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet384",
+                        "Ethernet392"
+                    ]
+                },
+                "24": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet400",
+                        "Ethernet408"
+                    ]
+                },
+                "25": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet416",
+                        "Ethernet424"
+                    ]
+                },
+                "26": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet432",
+                        "Ethernet440"
+                    ]
+                },
+                "27": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet448",
+                        "Ethernet456"
+                    ]
+                },
+                "28": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet464",
+                        "Ethernet472"
+                    ]
+                },
+                "29": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet480",
+                        "Ethernet488"
+                    ]
+                },
+                "30": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet496",
+                        "Ethernet504"
+                    ]
+                },
+                "31": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet304",
+                        "Ethernet312"
+                    ]
+                },
+                "32": {
+                    "max-ports": 10,
+                    "ports": [
+                        "Ethernet288",
+                        "Ethernet296"
+                    ]
+                }
+            }
+        }
+    }
+}

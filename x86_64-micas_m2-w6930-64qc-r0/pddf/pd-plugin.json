@@ -1,0 +1,47 @@
+{
+  "XCVR": {
+    "xcvr_present": {
+      "i2c": {
+        "valmap-QSFP-DD": {
+          "1": true,
+          "0": false
+        }
+      }
+    }
+  },
+
+  "PSU": {
+    "psu_present": {
+      "i2c": {
+        "valmap": {
+          "1": true,
+          "0": false
+        }
+      }
+    },
+
+    "psu_power_good": {
+      "i2c": {
+        "valmap": {
+          "1": true,
+          "0": false
+        }
+      }
+    },
+
+    "psu_fan_dir": {
+      "i2c": {
+        "valmap": {
+          "DPS-1300AB-6 S": "exhaust",
+          "GW-CRPS1300D": "exhaust"
+        }
+      }
+    },
+    "PSU_FAN_MAX_SPEED": "28000"
+  },
+
+  "FAN": {
+    "duty_cycle_to_pwm": "lambda dc: dc*255/100",
+    "pwm_to_duty_cycle": "lambda pwm: pwm*100/255"
+  }
+}
